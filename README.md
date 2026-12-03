@@ -1,44 +1,47 @@
-# Recreation of Classic Pokedex.
-# preview
+
+# Classic Pokédex
+
+A React application inspired by the classic Pokémon Pokédex, featuring a custom interface built with CSS and Pokémon data from PokéAPI.
+
+## Overview
+
+This project combines interface design and API integration to recreate the look of a classic Pokédex in the browser. The device layout and decorative details are built with CSS, while Pokémon content is retrieved from PokéAPI.
+
+## Preview
 
 ![Image text](https://github.com/KceroStudios/Pokedex/blob/POKEDEX-v0.1/public/prev.png)
 
-REACT js
-
-NODE v 16.14.2
-
-API : [POKEAPI](https://pokeapi.co/).
+## Live Demo
 
 DEMO: <a href="https://pokedex-rose-chi.vercel.app/" target="_blank">live view</a>
 
+## Features
 
+- Search for Pokémon through an interactive interface.
+- Retrieve Pokémon data from PokéAPI.
+- Explore a custom Pokédex layout inspired by the original device.
+- Interact with controls styled to match the classic design.
 
+## Technologies
 
-# Description
+- **React** — Component-based user interface.
+- **JavaScript** — Application logic and interactions.
+- **CSS** — Custom device design, layout, and styling.
+- **Axios** — HTTP requests to PokéAPI.
+- **React Icons** — Interface icons.
 
-More than just a children's game, this Pokédex offers the opportunity to explore various aspects of frontend development. Starting with the design, which was recreated entirely using CSS and JavaScript, without relying on images. It also allows the implementation of API consumption and other fundamental frontend elements.
+## Development Highlights
 
-# Dependencies
+- Translating a detailed visual concept into a browser interface.
+- Building reusable React components.
+- Working with asynchronous API requests.
+- Connecting user input to external data.
+- Combining CSS styling with interactive behavior.
 
-+-- @testing-library/jest-dom@5.16.5
+## Project Context
 
-+-- @testing-library/react@13.4.0
+Built as a frontend learning and portfolio project, with a focus on custom CSS design and working with an external API.
 
-+-- @testing-library/user-event@13.5.0
+## Credits
 
-+-- axios@1.1.2
-
-+-- react-dom@18.2.0
-
-+-- react-icons@4.6.0
-
-+-- react-scripts@5.0.1
-
-+-- react@18.2.0
-
-+-- svg-sprite-loader@6.0.11
-
-+-- web-vitals@2.1.4
-
-
-
+Pokémon data and image assets are provided through PokéAPI. Pokémon and related names and imagery belong to their respective owners. This is an unofficial fan project.
